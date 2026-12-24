@@ -1,0 +1,53 @@
+# ---- controlled-access input data (never commit patient-level data) ----
+data/
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.RDS
+*.rds
+*.RData
+*.rda
+*.Rda
+
+# ---- patient-level / derived tabular outputs ----
+*.csv
+*.tsv
+*.txt
+
+# ---- logs and run outputs ----
+*.log
+run_*/
+01_Data/
+02_Results/
+03_Tables/
+04_Validation/
+validation_summary.json
+unrounded_numeric.csv
+Formal_Numeric_Results.csv
+analysis_df*.csv
+analysis_df*.rds
+
+# ---- exported results, figures and audit artefacts ----
+results/
+output/
+*.pdf
+*.png
+*.tiff
+*.emf
+*_QA.md
+*Audit*Report*
+*Comparison*.csv
+
+# ---- static documentation CSV included in the public package ----
+!Table_Figure_Correspondence.csv
+
+# ---- local editor / OS files ----
+~$*
+.~lock.*
+.Rproj.user/
+.Rhistory
+.RData
+.Renvironment
+.DS_Store
+Thumbs.db
